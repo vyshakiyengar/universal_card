@@ -77,7 +77,7 @@ export default function Home() {
                 <div className="scan-editor-crop">
                   <Image
                     src="/images/whatsapp-card-editor.jpg"
-                    alt="Heya Cards’ WhatsApp form with a sample number for Alan Turing"
+                    alt="Heya Cards’ WhatsApp form with a sample number for Elon Musk"
                     width={744}
                     height={532}
                     unoptimized
@@ -107,7 +107,7 @@ export default function Home() {
                 <div className="scan-chat-display">
                   <div className="scan-chat-header">
                     <DestinationMark kind="whatsapp" />
-                    <span><strong>Alan Turing</strong><small>WhatsApp chat</small></span>
+                    <span><strong>Elon Musk</strong><small>WhatsApp chat</small></span>
                   </div>
                   <div className="scan-chat-compose"><span>Message</span><Send size={14} /></div>
                 </div>

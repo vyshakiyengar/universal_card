@@ -13,15 +13,15 @@ import { QrGraphic } from "./qr-graphic";
 
 const examples = {
   whatsapp: buildCardQr("https://wa.me/447700900123"),
-  email: buildCardQr("mailto:alan@example.com"),
+  email: buildCardQr("mailto:elon@example.com"),
   linkedin: buildCardQr("https://www.linkedin.com/company/linkedin"),
   instagram: buildCardQr("https://www.instagram.com/instagram/"),
   phone: buildCardQr("tel:+447700900123"),
   website: buildCardQr("https://example.com"),
   url: buildCardQr("https://example.com/hello"),
   universal: buildCardQr(makeCardPayload({
-    type: "universal", title: "Universal card", name: "Alan Turing",
-    emails: [{ label: "work", value: "alan@example.com" }],
+    type: "universal", title: "Universal card", name: "Elon Musk",
+    emails: [{ label: "work", value: "elon@example.com" }],
     phones: [{ label: "mobile", value: "+447700900123" }],
   }).payload),
   snapchat: buildCardQr("https://www.snapchat.com/"),
@@ -68,7 +68,7 @@ export function WalletExample({ children }: { children: React.ReactNode }) {
           <div className="device-wallet-label"><AppleWalletMark /> Apple Wallet</div>
           <div className="device-pass" style={walletSurfaceStyle(kind)} key={kind}>
             <div className="device-pass-brand"><DestinationMark kind={kind} /> {label}</div>
-            <div className="device-pass-name"><strong>Alan Turing</strong></div>
+            <div className="device-pass-name"><strong>Elon Musk</strong></div>
             <div className="device-pass-qr">
               <QrGraphic code={active} label={`Example ${label} QR`} maxWidth={91} />
               <small>{walletCardDesign(kind).action}</small>

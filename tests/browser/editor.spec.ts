@@ -147,7 +147,7 @@ test("the Studio illustration lifts WhatsApp as the page loads", async ({ page }
   await expect(card).toHaveCSS("animation-iteration-count", "1");
   await expect(page.locator("html")).toHaveAttribute("data-wallet-lift", "started");
   await expect(card).toHaveCSS("transform", "none");
-  await expect(card.locator(".stack-details strong")).toHaveText("Alan Turing");
+  await expect(card.locator(".stack-details strong")).toHaveText("Elon Musk");
   await expect(card.locator(".stack-qr svg")).toBeVisible();
 });
 

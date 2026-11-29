@@ -394,7 +394,7 @@ export function CardStudio({ account, trial = false, walletConfigured = false, s
                           </label>
                         )}
                         <label className="field">{draft.type === "universal" ? "Full name" : "Name on card"}
-                          <input value={draft.name ?? ""} maxLength={cardLimits.text} placeholder={draft.type === "universal" ? "Alan Turing" : "Your name"} autoComplete="name"
+                          <input value={draft.name ?? ""} maxLength={cardLimits.text} placeholder={draft.type === "universal" ? "Elon Musk" : "Your name"} autoComplete="name"
                             onChange={(event) => change({ ...draft, name: event.target.value })} />
                         </label>
                         {draft.type === "universal" && <UniversalFields draft={draft} onChange={change} />}
